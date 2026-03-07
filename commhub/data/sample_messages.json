@@ -1,0 +1,23 @@
+[
+  {
+    "id": "msg-001",
+    "timestamp": "2026-03-07T08:15:00Z",
+    "subject": "Leaking pipe in Unit 3B",
+    "body": "Hi, I am the tenant of 3B. There's a water leak in the kitchen that needs urgent attention.",
+    "thread_id": "thread-001"
+  },
+  {
+    "id": "msg-002",
+    "timestamp": "2026-03-07T08:20:00Z",
+    "subject": "Re: Leaking pipe in Unit 3B",
+    "body": "Thanks for reporting. I will dispatch a contractor today.",
+    "thread_id": "thread-001"
+  },
+  {
+    "id": "msg-003",
+    "timestamp": "2026-03-07T09:00:00Z",
+    "subject": "Prospect inquiry – 2‑bedroom availability",
+    "body": "Hello, I am interested in the 2‑bedroom unit on Main St. Could you send me the lease terms?",
+    "thread_id": "thread-002"
+  }
+]

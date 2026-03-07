@@ -1,0 +1,7 @@
+fastapi==0.111.0          # optional – for future API exposure
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+spacy==3.7.5               # if you replace rule‑based with NER
+# Uncomment the following if you want a transformer model:
+# transformers==4.41.2
+# torch==2.3.0
